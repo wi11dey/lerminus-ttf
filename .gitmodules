@@ -1,0 +1,6 @@
+[submodule "lerminus"]
+	path = lerminus
+	url = https://github.com/kisonecat/lerminus
+[submodule "mkttf"]
+	path = mkttf
+	url = https://github.com/tblue/mkttf
