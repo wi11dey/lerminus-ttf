@@ -4,3 +4,6 @@
 [submodule "mkttf"]
 	path = mkttf
 	url = https://github.com/tblue/mkttf
+[submodule "mkbold-mkitalic"]
+	path = mkbold-mkitalic
+	url = https://gitlab.com/unshumikan/mkbold-mkitalic.git
